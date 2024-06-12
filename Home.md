@@ -31,17 +31,17 @@ You might project a growth rate of 10% for the next five years.
 
 The terminal value represents the present value of all future cash flows beyond the forecast period, assuming a perpetual growth rate. It is calculated using the Gordon Growth Model:
 
-\[ \text{Terminal Value} = \frac{{\text{FCF in final forecast year} \times (1 + g)}}{{r - g}} \]
+Terminal Value = FCF in final forecast year *(1 + g)/(r - g)
 
 Where:
-- \( g \) = Perpetual growth rate (e.g., long-term GDP growth rate or inflation rate, typically 2-3%)
-- \( r \) = Discount rate (WACC)
+g = Perpetual growth rate (e.g., long-term GDP growth rate or inflation rate, typically 2-3%)
+r = Discount rate (WACC)
 
 ##### **Step 3: Determine the Discount Rate**
 
 The discount rate is the WACC, reflecting the cost of the company’s capital (equity and debt). It accounts for the risk associated with the company’s cash flows.
 
-\[ \text{WACC} = \frac{E}{V} \times Re + \frac{D}{V} \times Rd \times (1 - T) \]
+WACC = E/V * Re + D/V * Rd * (1 - T)
 
 Where:
 - \( E \) = Market value of equity
@@ -53,7 +53,7 @@ Where:
 
 The cost of equity can be estimated using the Capital Asset Pricing Model (CAPM):
 
-\[ Re = Rf + \beta \times (Rm - Rf) \]
+Re = Rf + beta * (Rm - Rf)
 
 Where:
 - \( Rf \) = Risk-free rate (e.g., yield on 10-year Treasury bonds)
@@ -64,11 +64,11 @@ Where:
 
 Discount the projected FCF and terminal value back to the present value using the WACC:
 
-\[ \text{PV of FCF} = \sum \frac{{FCF_t}}{{(1 + r)^t}} \]
+PV of FCF = FCF^t/(1 + r)^t
 
 Where \( t \) is the year and \( r \) is the discount rate.
 
-\[ \text{PV of Terminal Value} = \frac{{\text{Terminal Value}}}{{(1 + r)^n}} \]
+PV of Terminal Value = Terminal Value/(1 + r)^n
 
 Where \( n \) is the number of years in the forecast period.
 
@@ -76,15 +76,15 @@ Where \( n \) is the number of years in the forecast period.
 
 Sum the present values of the projected FCF and the terminal value to get the total enterprise value (EV):
 
-\[ \text{Enterprise Value} = \text{PV of FCF} + \text{PV of Terminal Value} \]
+Enterprise Value = PV of FCF + PV of Terminal Value
 
 Subtract net debt (total debt - cash) to find the equity value:
 
-\[ \text{Equity Value} = \text{Enterprise Value} - \text{Net Debt} \]
+Equity Value = Enterprise Value} - Net Debt
 
 Finally, divide the equity value by the number of shares outstanding to get the intrinsic value per share (target price):
 
-\[ \text{Target Price} = \frac{\text{Equity Value}}{\text{Shares Outstanding}} \]
+Target Price = Equity Value/Shares Outstanding
 
 #### **3. Practical Example**
 
